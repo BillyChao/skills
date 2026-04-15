@@ -1,0 +1,128 @@
+{
+  "source": "reddit-trending",
+  "timestamp": "2026-04-15T06:44:32.223Z",
+  "count": 10,
+  "metadata": {
+    "subreddits": [
+      "artificial",
+      "MachineLearning",
+      "ClaudeAI",
+      "ChatGPT",
+      "LocalLLaMA",
+      "singularity"
+    ],
+    "totalFetched": 56
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "🚨 RED ALERT: Tennessee is about to make building chatbots a Class A felony (15-25 years in prison). This is not a drill.",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1slu23a/red_alert_tennessee_is_about_to_make_building/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1slu23a/red_alert_tennessee_is_about_to_make_building/",
+      "author": "",
+      "created_utc": "2026-04-15T03:05:01+00:00"
+    },
+    {
+      "rank": 2,
+      "title": "The IRS Wants Smarter Audits. Palantir Could Help Decide Who Gets Flagged",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1slhx3l/the_irs_wants_smarter_audits_palantir_could_help/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1slhx3l/the_irs_wants_smarter_audits_palantir_could_help/",
+      "author": "",
+      "created_utc": "2026-04-14T18:55:26+00:00"
+    },
+    {
+      "rank": 3,
+      "title": "Claude Code Degradation: An interesting and novel find",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1slhln5/claude_code_degradation_an_interesting_and_novel/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1slhln5/claude_code_degradation_an_interesting_and_novel/",
+      "author": "",
+      "created_utc": "2026-04-14T18:44:12+00:00"
+    },
+    {
+      "rank": 4,
+      "title": "\"A serious threat to privacy\" Meta issued warning by 75 orgs over planned facial recognition in smart glasses",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1sl85f7/a_serious_threat_to_privacy_meta_issued_warning/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1sl85f7/a_serious_threat_to_privacy_meta_issued_warning/",
+      "author": "",
+      "created_utc": "2026-04-14T13:05:25+00:00"
+    },
+    {
+      "rank": 5,
+      "title": "openclaw ai agent vs just using chatgpt",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1sl564k/openclaw_ai_agent_vs_just_using_chatgpt/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1sl564k/openclaw_ai_agent_vs_just_using_chatgpt/",
+      "author": "",
+      "created_utc": "2026-04-14T10:50:42+00:00"
+    },
+    {
+      "rank": 6,
+      "title": "A New AI Tool Could Transform How We Diagnose Genetic Diseases",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1sljo6z/a_new_ai_tool_could_transform_how_we_diagnose/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1sljo6z/a_new_ai_tool_could_transform_how_we_diagnose/",
+      "author": "",
+      "created_utc": "2026-04-14T19:57:22+00:00"
+    },
+    {
+      "rank": 7,
+      "title": "thought experiment about how people see AI - AKA - triggering a ton of people on a sub",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1slppzq/thought_experiment_about_how_people_see_ai_aka/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1slppzq/thought_experiment_about_how_people_see_ai_aka/",
+      "author": "",
+      "created_utc": "2026-04-14T23:51:44+00:00"
+    },
+    {
+      "rank": 8,
+      "title": "Nvidia unveils Ising AI models for quantum error correction and calibration",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1slbvmc/nvidia_unveils_ising_ai_models_for_quantum_error/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1slbvmc/nvidia_unveils_ising_ai_models_for_quantum_error/",
+      "author": "",
+      "created_utc": "2026-04-14T15:24:07+00:00"
+    },
+    {
+      "rank": 9,
+      "title": "I think this could be helpful for many.",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1slvogy/i_think_this_could_be_helpful_for_many/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1slvogy/i_think_this_could_be_helpful_for_many/",
+      "author": "",
+      "created_utc": "2026-04-15T04:22:46+00:00"
+    },
+    {
+      "rank": 10,
+      "title": "I built Synapse AI: An open-source, DAG-based orchestrator for AI agents.",
+      "subreddit": "artificial",
+      "score": 0,
+      "num_comments": 0,
+      "url": "https://www.reddit.com/r/artificial/comments/1slu8m1/i_built_synapse_ai_an_opensource_dagbased/",
+      "permalink": "https://www.reddit.com/r/artificial/comments/1slu8m1/i_built_synapse_ai_an_opensource_dagbased/",
+      "author": "",
+      "created_utc": "2026-04-15T03:13:29+00:00"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "source": "polymarket-trending",
+  "timestamp": "2026-04-15T06:44:31.179Z",
+  "count": 10,
+  "metadata": {
+    "tags": [
+      "AI",
+      "Technology"
+    ],
+    "totalUnique": 20
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": "1706358",
+      "question": "Military action against Iran ends by April 17, 2026?",
+      "volume24hr": 6868002.120000001,
+      "liquidity": 3213362.66439,
+      "yes_probability": "100.0%",
+      "no_probability": "0.1%",
+      "slug": "military-action-against-iran-ends-by-april-17-2026",
+      "url": "https://polymarket.com/event/military-action-against-iran-ends-by-april-17-2026"
+    },
+    {
+      "rank": 2,
+      "id": "1662802",
+      "question": "Trump announces end of military operations against Iran by April 15th?",
+      "volume24hr": 2117352.9205640038,
+      "liquidity": 140953.47305,
+      "yes_probability": "2.8%",
+      "no_probability": "97.3%",
+      "slug": "trump-announces-end-of-military-operations-against-iran-by-april-15th-962-364-677",
+      "url": "https://polymarket.com/event/trump-announces-end-of-military-operations-against-iran-by-april-15th-962-364-677"
+    },
+    {
+      "rank": 3,
+      "id": "558978",
+      "question": "Will Curaçao win the 2026 FIFA World Cup?",
+      "volume24hr": 1922525.117499,
+      "liquidity": 4058378.15888,
+      "yes_probability": "0.1%",
+      "no_probability": "99.9%",
+      "slug": "will-curaao-win-the-2026-fifa-world-cup",
+      "url": "https://polymarket.com/event/will-curaao-win-the-2026-fifa-world-cup"
+    },
+    {
+      "rank": 4,
+      "id": "669663",
+      "question": "Will the Fed increase interest rates by 25+ bps after the April 2026 meeting?",
+      "volume24hr": 1653457.060621,
+      "liquidity": 1334650.7397,
+      "yes_probability": "0.4%",
+      "no_probability": "99.6%",
+      "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2026-meeting",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2026-meeting"
+    },
+    {
+      "rank": 5,
+      "id": "1501205",
+      "question": "Will PH win the third most seats in the 2026 Colombian Chamber of Representatives election?",
+      "volume24hr": 1547670.390079998,
+      "liquidity": 7798.24115,
+      "yes_probability": "0.5%",
+      "no_probability": "99.5%",
+      "slug": "will-ph-win-the-third-most-seats-in-the-2026-colombian-chamber-of-representatives-election",
+      "url": "https://polymarket.com/event/will-ph-win-the-third-most-seats-in-the-2026-colombian-chamber-of-representatives-election"
+    },
+    {
+      "rank": 6,
+      "id": "669660",
+      "question": "Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting?",
+      "volume24hr": 1519692.6949160015,
+      "liquidity": 1947637.40695,
+      "yes_probability": "0.4%",
+      "no_probability": "99.7%",
+      "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2026-meeting",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2026-meeting"
+    },
+    {
+      "rank": 7,
+      "id": "947268",
+      "question": "Will Rafael López Aliaga win the 2026 Peruvian presidential election?",
+      "volume24hr": 1407041.5872430035,
+      "liquidity": 173465.1223,
+      "yes_probability": "6.5%",
+      "no_probability": "93.5%",
+      "slug": "will-rafael-lpez-aliaga-win-the-2026-peruvian-presidential-election",
+      "url": "https://polymarket.com/event/will-rafael-lpez-aliaga-win-the-2026-peruvian-presidential-election"
+    },
+    {
+      "rank": 8,
+      "id": "947289",
+      "question": "Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election?",
+      "volume24hr": 1378749.0260970008,
+      "liquidity": 137013.6451,
+      "yes_probability": "27.4%",
+      "no_probability": "72.7%",
+      "slug": "will-roberto-snchez-palomino-win-the-2026-peruvian-presidential-election",
+      "url": "https://polymarket.com/event/will-roberto-snchez-palomino-win-the-2026-peruvian-presidential-election"
+    },
+    {
+      "rank": 9,
+      "id": "669662",
+      "question": "Will there be no change in Fed interest rates after the April 2026 meeting?",
+      "volume24hr": 1348455.9143390006,
+      "liquidity": 922612.53388,
+      "yes_probability": "98.9%",
+      "no_probability": "1.1%",
+      "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-april-2026-meeting",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-april-2026-meeting"
+    },
+    {
+      "rank": 10,
+      "id": "669661",
+      "question": "Will the Fed decrease interest rates by 25 bps after the April 2026 meeting?",
+      "volume24hr": 1244042.2766680003,
+      "liquidity": 978491.17882,
+      "yes_probability": "0.4%",
+      "no_probability": "99.6%",
+      "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-april-2026-meeting",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-april-2026-meeting"
+    }
+  ]
+}

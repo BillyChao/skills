@@ -1,0 +1,216 @@
+{
+  "source": "github-trending",
+  "timestamp": "2026-04-15T06:44:35.215Z",
+  "count": 0,
+  "metadata": {
+    "daily": {
+      "count": 5,
+      "items": [
+        {
+          "rank": 1,
+          "name": "forrestchang/andrej-karpathy-skills",
+          "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+          "language": "N/A",
+          "stars": 36371,
+          "starsGained": 9263,
+          "url": "https://github.com/forrestchang/andrej-karpathy-skills"
+        },
+        {
+          "rank": 2,
+          "name": "thedotmack/claude-mem",
+          "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+          "language": "TypeScript",
+          "stars": 56349,
+          "starsGained": 2997,
+          "url": "https://github.com/thedotmack/claude-mem"
+        },
+        {
+          "rank": 3,
+          "name": "jamiepine/voicebox",
+          "description": "The open-source voice synthesis studio",
+          "language": "TypeScript",
+          "stars": 17622,
+          "starsGained": 1162,
+          "url": "https://github.com/jamiepine/voicebox"
+        },
+        {
+          "rank": 4,
+          "name": "pascalorg/editor",
+          "description": "Create and share 3D architectural projects.",
+          "language": "TypeScript",
+          "stars": 11930,
+          "starsGained": 820,
+          "url": "https://github.com/pascalorg/editor"
+        },
+        {
+          "rank": 5,
+          "name": "microsoft/markitdown",
+          "description": "Python tool for converting files and office documents to Markdown.",
+          "language": "Python",
+          "stars": 108836,
+          "starsGained": 1675,
+          "url": "https://github.com/microsoft/markitdown"
+        }
+      ]
+    },
+    "monthly": {
+      "count": 17,
+      "items": [
+        {
+          "rank": 1,
+          "name": "NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 86259,
+          "starsGained": 76339,
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "rank": 2,
+          "name": "mattpocock/skills",
+          "description": "My personal directory of skills, straight from my .claude directory.",
+          "language": "Shell",
+          "stars": 15089,
+          "starsGained": 13952,
+          "url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "rank": 3,
+          "name": "Crosstalk-Solutions/project-nomad",
+          "description": "Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.",
+          "language": "TypeScript",
+          "stars": 23719,
+          "starsGained": 23194,
+          "url": "https://github.com/Crosstalk-Solutions/project-nomad"
+        },
+        {
+          "rank": 4,
+          "name": "FujiwaraChoki/MoneyPrinterV2",
+          "description": "Automate the process of making money online.",
+          "language": "Python",
+          "stars": 29594,
+          "starsGained": 14719,
+          "url": "https://github.com/FujiwaraChoki/MoneyPrinterV2"
+        },
+        {
+          "rank": 5,
+          "name": "siddharthvaddem/openscreen",
+          "description": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
+          "language": "TypeScript",
+          "stars": 29867,
+          "starsGained": 21866,
+          "url": "https://github.com/siddharthvaddem/openscreen"
+        },
+        {
+          "rank": 6,
+          "name": "bytedance/deer-flow",
+          "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+          "language": "Python",
+          "stars": 61622,
+          "starsGained": 31482,
+          "url": "https://github.com/bytedance/deer-flow"
+        },
+        {
+          "rank": 7,
+          "name": "jarrodwatts/claude-hud",
+          "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+          "language": "JavaScript",
+          "stars": 19253,
+          "starsGained": 14720,
+          "url": "https://github.com/jarrodwatts/claude-hud"
+        },
+        {
+          "rank": 8,
+          "name": "mvanhorn/last30days-skill",
+          "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "language": "Python",
+          "stars": 21949,
+          "starsGained": 17814,
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "rank": 9,
+          "name": "google-ai-edge/gallery",
+          "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+          "language": "Kotlin",
+          "stars": 21088,
+          "starsGained": 5745,
+          "url": "https://github.com/google-ai-edge/gallery"
+        },
+        {
+          "rank": 10,
+          "name": "affaan-m/everything-claude-code",
+          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "language": "JavaScript",
+          "stars": 156478,
+          "starsGained": 81407,
+          "url": "https://github.com/affaan-m/everything-claude-code"
+        },
+        {
+          "rank": 11,
+          "name": "TauricResearch/TradingAgents",
+          "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+          "language": "Python",
+          "stars": 50538,
+          "starsGained": 18642,
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        },
+        {
+          "rank": 12,
+          "name": "langchain-ai/open-swe",
+          "description": "An Open-Source Asynchronous Coding Agent",
+          "language": "Python",
+          "stars": 9542,
+          "starsGained": 4290,
+          "url": "https://github.com/langchain-ai/open-swe"
+        },
+        {
+          "rank": 13,
+          "name": "obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 152848,
+          "starsGained": 70149,
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "rank": 14,
+          "name": "forrestchang/andrej-karpathy-skills",
+          "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+          "language": "N/A",
+          "stars": 36372,
+          "starsGained": 23210,
+          "url": "https://github.com/forrestchang/andrej-karpathy-skills"
+        },
+        {
+          "rank": 15,
+          "name": "shareAI-lab/learn-claude-code",
+          "description": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
+          "language": "TypeScript",
+          "stars": 53481,
+          "starsGained": 27017,
+          "url": "https://github.com/shareAI-lab/learn-claude-code"
+        },
+        {
+          "rank": 16,
+          "name": "microsoft/VibeVoice",
+          "description": "Open-Source Frontier Voice AI",
+          "language": "Python",
+          "stars": 39585,
+          "starsGained": 16017,
+          "url": "https://github.com/microsoft/VibeVoice"
+        },
+        {
+          "rank": 17,
+          "name": "microsoft/markitdown",
+          "description": "Python tool for converting files and office documents to Markdown.",
+          "language": "Python",
+          "stars": 108836,
+          "starsGained": 17711,
+          "url": "https://github.com/microsoft/markitdown"
+        }
+      ]
+    }
+  },
+  "items": []
+}

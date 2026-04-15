@@ -1,0 +1,342 @@
+{
+  "source": "hackernews",
+  "timestamp": "2026-04-15T06:44:33.458Z",
+  "count": 30,
+  "metadata": {
+    "topStories": {
+      "count": 30
+    }
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 47774789,
+      "title": "Fixing a 20-year-old bug in Enlightenment E16",
+      "url": "https://iczelia.net/posts/e16-20-year-old-bug/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47774789",
+      "score": 43,
+      "author": "snoofydude",
+      "comments": 10,
+      "time": "2026-04-15T04:47:00.000Z"
+    },
+    {
+      "rank": 2,
+      "id": 47768133,
+      "title": "Claude Code Routines",
+      "url": "https://code.claude.com/docs/en/routines",
+      "hnUrl": "https://news.ycombinator.com/item?id=47768133",
+      "score": 563,
+      "author": "matthieu_bl",
+      "comments": 331,
+      "time": "2026-04-14T16:54:33.000Z"
+    },
+    {
+      "rank": 3,
+      "id": 47773812,
+      "title": "Dependency cooldowns turn you into a free-rider",
+      "url": "https://calpaterson.com/deps.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=47773812",
+      "score": 75,
+      "author": "pabs3",
+      "comments": 40,
+      "time": "2026-04-15T02:03:12.000Z"
+    },
+    {
+      "rank": 4,
+      "id": 47773788,
+      "title": "Not all elementary functions can be expressed with exp-minus-log",
+      "url": "https://www.stylewarning.com/posts/not-all-elementary/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47773788",
+      "score": 62,
+      "author": "mmastrac",
+      "comments": 35,
+      "time": "2026-04-15T01:59:18.000Z"
+    },
+    {
+      "rank": 5,
+      "id": 47765604,
+      "title": "Rare concert recordings are landing on the Internet Archive",
+      "url": "https://techcrunch.com/2026/04/13/thousands-of-rare-concert-recordings-are-landing-on-the-internet-archive-listen-now/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47765604",
+      "score": 606,
+      "author": "jrm-veris",
+      "comments": 177,
+      "time": "2026-04-14T13:46:31.000Z"
+    },
+    {
+      "rank": 6,
+      "id": 47775183,
+      "title": "Amazon to acquire Globalstar and expand Amazon Leo satellite network",
+      "url": "https://www.businesswire.com/news/home/20260414237496/en/Amazon-to-Acquire-Globalstar-and-Expand-Amazon-Leo-Satellite-Network",
+      "hnUrl": "https://news.ycombinator.com/item?id=47775183",
+      "score": 24,
+      "author": "homarp",
+      "comments": 1,
+      "time": "2026-04-15T05:54:29.000Z"
+    },
+    {
+      "rank": 7,
+      "id": 47739278,
+      "title": "My adventure in designing API keys",
+      "url": "https://vjay15.github.io/blog/apikeys/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47739278",
+      "score": 10,
+      "author": "vjay15",
+      "comments": 2,
+      "time": "2026-04-12T13:17:45.000Z"
+    },
+    {
+      "rank": 8,
+      "id": 47724571,
+      "title": "A communist Apple II and fourteen years of not knowing what you're testing",
+      "url": "https://llama.gs/blog/index.php/2026/04/10/friday-archaeology-a-communist-apple-ii-and-fourteen-years-of-not-knowing-what-youre-testing/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47724571",
+      "score": 125,
+      "author": "major4x",
+      "comments": 19,
+      "time": "2026-04-10T22:36:24.000Z"
+    },
+    {
+      "rank": 9,
+      "id": 47732535,
+      "title": "The Orange Pi 6 Plus",
+      "url": "https://taoofmac.com/space/reviews/2026/04/11/1900",
+      "hnUrl": "https://news.ycombinator.com/item?id=47732535",
+      "score": 170,
+      "author": "rcarmo",
+      "comments": 121,
+      "time": "2026-04-11T17:48:02.000Z"
+    },
+    {
+      "rank": 10,
+      "id": 47725897,
+      "title": "Installing OpenBSD on the Pomera DM250 Writerdeck",
+      "url": "https://jcs.org/2026/04/09/openbsd-dm250",
+      "hnUrl": "https://news.ycombinator.com/item?id=47725897",
+      "score": 29,
+      "author": "djfergus",
+      "comments": 7,
+      "time": "2026-04-11T00:47:06.000Z"
+    },
+    {
+      "rank": 11,
+      "id": 47721076,
+      "title": "Understanding Clojure's Persistent Vectors, pt. 1 (2013)",
+      "url": "https://hypirion.com/musings/understanding-persistent-vector-pt-1",
+      "hnUrl": "https://news.ycombinator.com/item?id=47721076",
+      "score": 63,
+      "author": "mirzap",
+      "comments": 9,
+      "time": "2026-04-10T17:14:18.000Z"
+    },
+    {
+      "rank": 12,
+      "id": 47772012,
+      "title": "Stop Flock",
+      "url": "https://stopflock.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=47772012",
+      "score": 570,
+      "author": "cdrnsf",
+      "comments": 144,
+      "time": "2026-04-14T21:56:05.000Z"
+    },
+    {
+      "rank": 13,
+      "id": 47728662,
+      "title": "Picasso’s Guernica (Gigapixel)",
+      "url": "https://guernica.museoreinasofia.es/gigapixel/#3/63.11/-120.59",
+      "hnUrl": "https://news.ycombinator.com/item?id=47728662",
+      "score": 98,
+      "author": "guigar",
+      "comments": 22,
+      "time": "2026-04-11T08:27:06.000Z"
+    },
+    {
+      "rank": 14,
+      "id": 47722731,
+      "title": "PCBWay sponsorship: full-size SD module for Arduino projects",
+      "url": "https://www.colino.net/wordpress/archives/2026/04/10/pcbway-sponsorship-full-size-sd-module-for-arduino-projects/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47722731",
+      "score": 10,
+      "author": "ibobev",
+      "comments": 4,
+      "time": "2026-04-10T19:41:45.000Z"
+    },
+    {
+      "rank": 15,
+      "id": 47767676,
+      "title": "5NF and Database Design",
+      "url": "https://kb.databasedesignbook.com/posts/5nf/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47767676",
+      "score": 154,
+      "author": "petalmind",
+      "comments": 57,
+      "time": "2026-04-14T16:22:49.000Z"
+    },
+    {
+      "rank": 16,
+      "id": 47773168,
+      "title": "Don't feel like exercising? Maybe it's the wrong time of day for you",
+      "url": "https://www.bbc.com/news/articles/cd6lzpxwx50o",
+      "hnUrl": "https://news.ycombinator.com/item?id=47773168",
+      "score": 48,
+      "author": "tagawa",
+      "comments": 26,
+      "time": "2026-04-15T00:20:58.000Z"
+    },
+    {
+      "rank": 17,
+      "id": 47768339,
+      "title": "Turn your best AI prompts into one-click tools in Chrome",
+      "url": "https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47768339",
+      "score": 147,
+      "author": "xnx",
+      "comments": 71,
+      "time": "2026-04-14T17:09:43.000Z"
+    },
+    {
+      "rank": 18,
+      "id": 47774781,
+      "title": "Saying goodbye to Agile",
+      "url": "https://lewiscampbell.tech/blog/260414.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=47774781",
+      "score": 99,
+      "author": "matrixhelix",
+      "comments": 83,
+      "time": "2026-04-15T04:45:37.000Z"
+    },
+    {
+      "rank": 19,
+      "id": 47758870,
+      "title": "Let's talk space toilets",
+      "url": "https://mceglowski.substack.com/p/lets-talk-space-toilets",
+      "hnUrl": "https://news.ycombinator.com/item?id=47758870",
+      "score": 169,
+      "author": "zdw",
+      "comments": 48,
+      "time": "2026-04-13T22:41:19.000Z"
+    },
+    {
+      "rank": 20,
+      "id": 47759420,
+      "title": "The dangers of California's legislation to censor 3D printing",
+      "url": "https://www.eff.org/deeplinks/2026/04/dangers-californias-legislation-censor-3d-printing",
+      "hnUrl": "https://news.ycombinator.com/item?id=47759420",
+      "score": 344,
+      "author": "salkahfi",
+      "comments": 337,
+      "time": "2026-04-13T23:44:24.000Z"
+    },
+    {
+      "rank": 21,
+      "id": 47723729,
+      "title": "Game: Print Gallery Of An Artist, A brief exploration of recursive spaces",
+      "url": "https://managore.itch.io/print-gallery-of-an-artist",
+      "hnUrl": "https://news.ycombinator.com/item?id=47723729",
+      "score": 14,
+      "author": "zdw",
+      "comments": 3,
+      "time": "2026-04-10T21:13:12.000Z"
+    },
+    {
+      "rank": 22,
+      "id": 47769796,
+      "title": "Tell HN: Fiverr left customer files public and searchable",
+      "url": "https://news.ycombinator.com/item?id=47769796",
+      "hnUrl": "https://news.ycombinator.com/item?id=47769796",
+      "score": 544,
+      "author": "morpheuskafka",
+      "comments": 110,
+      "time": "2026-04-14T18:56:40.000Z"
+    },
+    {
+      "rank": 23,
+      "id": 47770770,
+      "title": "Trusted access for the next era of cyber defense",
+      "url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47770770",
+      "score": 73,
+      "author": "surprisetalk",
+      "comments": 49,
+      "time": "2026-04-14T20:07:20.000Z"
+    },
+    {
+      "rank": 24,
+      "id": 47707382,
+      "title": "Guide.world: A compendium of travel guides",
+      "url": "https://guide.world/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47707382",
+      "score": 97,
+      "author": "firloop",
+      "comments": 17,
+      "time": "2026-04-09T18:17:32.000Z"
+    },
+    {
+      "rank": 25,
+      "id": 47768813,
+      "title": "I wrote to Flock's privacy contact to opt out of their domestic spying program",
+      "url": "https://honeypot.net/2026/04/14/i-wrote-to-flocks-privacy.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=47768813",
+      "score": 577,
+      "author": "speckx",
+      "comments": 231,
+      "time": "2026-04-14T17:47:00.000Z"
+    },
+    {
+      "rank": 26,
+      "id": 47738962,
+      "title": "Troubleshooting Email Delivery to Microsoft Users",
+      "url": "https://rozumem.xyz/posts/14",
+      "hnUrl": "https://news.ycombinator.com/item?id=47738962",
+      "score": 62,
+      "author": "rozumem",
+      "comments": 15,
+      "time": "2026-04-12T12:40:34.000Z"
+    },
+    {
+      "rank": 27,
+      "id": 47768750,
+      "title": "Show HN: Plain – The full-stack Python framework designed for humans and agents",
+      "url": "https://github.com/dropseed/plain",
+      "hnUrl": "https://news.ycombinator.com/item?id=47768750",
+      "score": 81,
+      "author": "focom",
+      "comments": 31,
+      "time": "2026-04-14T17:43:17.000Z"
+    },
+    {
+      "rank": 28,
+      "id": 47762641,
+      "title": "Introspective Diffusion Language Models",
+      "url": "https://introspective-diffusion.github.io/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47762641",
+      "score": 258,
+      "author": "zagwdt",
+      "comments": 45,
+      "time": "2026-04-14T07:57:33.000Z"
+    },
+    {
+      "rank": 29,
+      "id": 47760529,
+      "title": "DaVinci Resolve – Photo",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/photo",
+      "hnUrl": "https://news.ycombinator.com/item?id=47760529",
+      "score": 1091,
+      "author": "thebiblelover7",
+      "comments": 273,
+      "time": "2026-04-14T02:25:15.000Z"
+    },
+    {
+      "rank": 30,
+      "id": 47760764,
+      "title": "A new spam policy for “back button hijacking”",
+      "url": "https://developers.google.com/search/blog/2026/04/back-button-hijacking",
+      "hnUrl": "https://news.ycombinator.com/item?id=47760764",
+      "score": 865,
+      "author": "zdw",
+      "comments": 489,
+      "time": "2026-04-14T03:06:27.000Z"
+    }
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "source": "follow-builders",
+  "timestamp": "2026-04-15T06:44:31.167Z",
+  "count": 13,
+  "metadata": {
+    "generatedAt": "2026-04-14T07:27:54.046Z",
+    "tweets": {
+      "count": 12,
+      "totalTweets": 25,
+      "items": [
+        {
+          "name": "Swyx",
+          "handle": "@swyx",
+          "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @dxtipshq \n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+          "topTweets": [
+            {
+              "text": "btw ~80% of the world’s agents and ai engineering is done in these 3 square miles https://t.co/dBBQYK0uW3 https://t.co/hLfmiJ3dzg",
+              "likes": 774,
+              "retweets": 20,
+              "replies": 44,
+              "url": "https://x.com/swyx/status/2043778767798317349",
+              "createdAt": "2026-04-13T19:50:04.000Z"
+            },
+            {
+              "text": "If you're looking to improve your writing game, Anh is one of the most consistent heavy hitters I know in devtools HN and she literally just open sourced her writing Skills template for you to use below! https://t.co/jIwfSqDmmz https://t.co/mCbhMHFdAx",
+              "likes": 527,
+              "retweets": 25,
+              "replies": 9,
+              "url": "https://x.com/swyx/status/2043786360012845509",
+              "createdAt": "2026-04-13T20:20:14.000Z"
+            },
+            {
+              "text": "TIL @cognition usage has ~DOUBLED globally since these 2 launches. people are finding all sorts of creative usecases when u can compose agents together and make them proactive.\n\nagent recursion is all you need? https://t.co/YGyuc5O1C0 https://t.co/gakNOYQSas",
+              "likes": 78,
+              "retweets": 5,
+              "replies": 8,
+              "url": "https://x.com/swyx/status/2043770029024653798",
+              "createdAt": "2026-04-13T19:15:20.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Kevin Weil",
+          "handle": "@kevinweil",
+          "bio": "VP Science @OpenAI, BoD @Cisco @nature_org, LTC @USArmyReserve\nEx: Pres @Planet, Head of Product @Instagram @Twitter\n❤️ @elizabeth ultramarathons kids cats math",
+          "topTweets": [
+            {
+              "text": "Could not agree more with @gdb. https://t.co/G7ixIxeYV0",
+              "likes": 72,
+              "retweets": 1,
+              "replies": 1,
+              "url": "https://x.com/kevinweil/status/2043934843487302114",
+              "createdAt": "2026-04-14T06:10:15.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Peter Yang",
+          "handle": "@petergyang",
+          "bio": "I share extremely practical AI tutorials and interviews | Join 140K+ readers at https://t.co/XYKTmGVH14 | Product at Roblox",
+          "topTweets": [
+            {
+              "text": "I know OpenClaw isn't part of OpenAI but this feels like a mini-crisis for OpenAI if the GPT integration doesn't improve soon.\n\nThe bar is GPT needs to be just as good if not better for OpenClaw as Opus. https://t.co/zTVCpzI3EQ",
+              "likes": 279,
+              "retweets": 7,
+              "replies": 130,
+              "url": "https://x.com/petergyang/status/2043732939817791979",
+              "createdAt": "2026-04-13T16:47:58.000Z"
+            },
+            {
+              "text": "The thing I have to remind myself constantly with OpenClaw, Claude Code, and the like is am I actually setting up workflows to get real work done or am I just optimizing my OpenClaw and Claude Code setup.\n\nVery easy to just do the latter because it feels like progress (and is fun",
+              "likes": 199,
+              "retweets": 5,
+              "replies": 65,
+              "url": "https://x.com/petergyang/status/2043848480423325757",
+              "createdAt": "2026-04-14T00:27:05.000Z"
+            },
+            {
+              "text": "lol straight fire🔥 https://t.co/wbWiCGizqR",
+              "likes": 8,
+              "retweets": 0,
+              "replies": 0,
+              "url": "https://x.com/petergyang/status/2043880587623313826",
+              "createdAt": "2026-04-14T02:34:40.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Nan Yu",
+          "handle": "@thenanyu",
+          "bio": "head of product @linear",
+          "topTweets": [
+            {
+              "text": "Bill Simmons Tommy Gunn energy https://t.co/sC7SrYU2te",
+              "likes": 1,
+              "retweets": 0,
+              "replies": 0,
+              "url": "https://x.com/thenanyu/status/2043885767152320875",
+              "createdAt": "2026-04-14T02:55:15.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Thariq",
+          "handle": "@trq212",
+          "bio": "Claude Code @anthropicai.   prev YC W20, mit media lab. \n\ntowards machines of loving grace",
+          "topTweets": [
+            {
+              "text": "Have you tried the new Claude Code renderer? What has your experience been like?\n\nIf you haven't, you can enable it with: CLAUDE_CODE_NO_FLICKER=1 claude https://t.co/VqXbsfSlTJ",
+              "likes": 1043,
+              "retweets": 44,
+              "replies": 239,
+              "url": "https://x.com/trq212/status/2043814646600348046",
+              "createdAt": "2026-04-13T22:12:38.000Z"
+            },
+            {
+              "text": "Full docs are here: https://t.co/4JfkQb98Ir",
+              "likes": 49,
+              "retweets": 2,
+              "replies": 3,
+              "url": "https://x.com/trq212/status/2043814648315818242",
+              "createdAt": "2026-04-13T22:12:39.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Amjad Masad",
+          "handle": "@amasad",
+          "bio": "ceo @replit. civilizationist",
+          "topTweets": [
+            {
+              "text": "You can now configure your app hosting region. Especially useful for compliance &amp; privacy laws. https://t.co/E1A9sbxIpP",
+              "likes": 202,
+              "retweets": 21,
+              "replies": 23,
+              "url": "https://x.com/amasad/status/2043785145606656223",
+              "createdAt": "2026-04-13T20:15:25.000Z"
+            },
+            {
+              "text": "GPT-2 was actually too dangerous…ly hilarious https://t.co/NqS5Ey4rOk",
+              "likes": 73,
+              "retweets": 0,
+              "replies": 6,
+              "url": "https://x.com/amasad/status/2043897322690752904",
+              "createdAt": "2026-04-14T03:41:10.000Z"
+            },
+            {
+              "text": "Most people are loose with what’s measurable and rigid with what’s inherently fuzzy. They bend data to fit the story, but demand precision from things that don’t survive contact with reality.\n\nLARPing rigor.",
+              "likes": 48,
+              "retweets": 4,
+              "replies": 7,
+              "url": "https://x.com/amasad/status/2043948524908490953",
+              "createdAt": "2026-04-14T07:04:37.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Guillermo Rauch",
+          "handle": "@rauchg",
+          "bio": "@vercel CEO",
+          "topTweets": [
+            {
+              "text": "Today we're open sourcing https://t.co/p76KVdY7dG, a reference platform for cloud coding agents.\n\nYou've heard that companies like Stripe (Minions), Ramp (Inspect), Spotify (Honk), Block (Goose), and others are building their own \"AI software factories\". Why?\n\n1️⃣ On a technical ",
+              "likes": 2082,
+              "retweets": 154,
+              "replies": 79,
+              "url": "https://x.com/rauchg/status/2043869656931529034",
+              "createdAt": "2026-04-14T01:51:14.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Aaron Levie",
+          "handle": "@levie",
+          "bio": "ceo @box - your business lives in content. unleash it with AI",
+          "topTweets": [
+            {
+              "text": "The more enterprises I talk to about AI agent transformation, the more it’s clear that there is going to be a new type of role in most enterprises going forward. The job is to be the agent deployer and manager in teams. Here’s the rough JD:\n\nThis person will need to figure out wh",
+              "likes": 1265,
+              "retweets": 132,
+              "replies": 105,
+              "url": "https://x.com/levie/status/2043883641366032638",
+              "createdAt": "2026-04-14T02:46:48.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ryo Lu",
+          "handle": "@ryolu_",
+          "bio": "Design @Cursor_ai. Early @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+          "topTweets": [
+            {
+              "text": "come hang out if you’re in SF! https://t.co/TOvyrATnq3",
+              "likes": 162,
+              "retweets": 4,
+              "replies": 13,
+              "url": "https://x.com/ryolu_/status/2043764673527595095",
+              "createdAt": "2026-04-13T18:54:04.000Z"
+            },
+            {
+              "text": "split it up, down, left, right, your way\n\nmore customizations and multi-agent views are coming https://t.co/ijda4QylQw",
+              "likes": 91,
+              "retweets": 6,
+              "replies": 7,
+              "url": "https://x.com/ryolu_/status/2043891602381500583",
+              "createdAt": "2026-04-14T03:18:26.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Garry Tan",
+          "handle": "@garrytan",
+          "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+          "topTweets": [
+            {
+              "text": "https://t.co/OAfCynPNcW",
+              "likes": 72,
+              "retweets": 1,
+              "replies": 7,
+              "url": "https://x.com/garrytan/status/2043946845781799087",
+              "createdAt": "2026-04-14T06:57:57.000Z"
+            },
+            {
+              "text": "GBrain v0.9.3 now available. Search tuning, search evals, CJK queries, and better health checks! Plus lots of security hotfixes. \n\nAsk your claw or hermes to upgrade. https://t.co/ywYaRruXEZ",
+              "likes": 33,
+              "retweets": 1,
+              "replies": 7,
+              "url": "https://x.com/garrytan/status/2043948627291451625",
+              "createdAt": "2026-04-14T07:05:02.000Z"
+            },
+            {
+              "text": "GBrain is an opinionated setup that is literally *my* OpenClaw/Hermes Agent setup. It's not just opinionated search but also skillpacks including a voice agent built on OpenAI Realtime (about to upgrade to Gemini Live) so your Claw can talk to you. \n\nhttps://t.co/yFpFU4pn5b",
+              "likes": 10,
+              "retweets": 1,
+              "replies": 3,
+              "url": "https://x.com/garrytan/status/2043948971568312473",
+              "createdAt": "2026-04-14T07:06:24.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Nikunj Kothari",
+          "handle": "@nikunj",
+          "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+          "topTweets": [
+            {
+              "text": "https://t.co/t6b127WN0I",
+              "likes": 52,
+              "retweets": 2,
+              "replies": 4,
+              "url": "https://x.com/nikunj/status/2043833945251561584",
+              "createdAt": "2026-04-13T23:29:19.000Z"
+            },
+            {
+              "text": "Frontier labs greatest retention perk must be truly unlimited tokens 😅\n\n> person joins a fast growing “agentic” startup\n> discovers there are token limits\n> discovers they have to use open source models to balance costs\n> decides to say f this and go back to said frontier lab\n\nT",
+              "likes": 50,
+              "retweets": 0,
+              "replies": 4,
+              "url": "https://x.com/nikunj/status/2043808491807396059",
+              "createdAt": "2026-04-13T21:48:11.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Dan Shipper",
+          "handle": "@danshipper",
+          "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+          "topTweets": [
+            {
+              "text": "Software engineering in 2026 needs two roles: \n\nA pirate and an architect.\n\nThe pirate codes as fast as possible to figure out what's valuable. The architect turns that sloppy mess into a well-oiled machine.\n\nHere's how it works and why: https://t.co/TDjCnt5Odl",
+              "likes": 327,
+              "retweets": 27,
+              "replies": 19,
+              "url": "https://x.com/danshipper/status/2043819933675450455",
+              "createdAt": "2026-04-13T22:33:39.000Z"
+            },
+            {
+              "text": "“An agent is just folder” is an insanely good mental model \n\nKieran has changed the way I think about AI systems. Worth your time 👇 https://t.co/qLKaQFzfMx",
+              "likes": 247,
+              "retweets": 17,
+              "replies": 8,
+              "url": "https://x.com/danshipper/status/2043739805276619223",
+              "createdAt": "2026-04-13T17:15:15.000Z"
+            },
+            {
+              "text": "new technology requires philosophy\n\nhere’s how language models have changed how I think about the world:\n https://t.co/jTlwstPnEa",
+              "likes": 23,
+              "retweets": 3,
+              "replies": 0,
+              "url": "https://x.com/danshipper/status/2043723146683908414",
+              "createdAt": "2026-04-13T16:09:03.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    "podcasts": {
+      "count": 1,
+      "items": [
+        {
+          "name": "No Priors",
+          "title": "AI for Atoms: How Periodic Labs is Revolutionizing Materials Engineering with Co-Founder Liam Fedus",
+          "url": "https://www.youtube.com/@NoPriorsPodcast",
+          "publishedAt": "2026-04-03T10:00:00.000Z",
+          "transcriptLength": 34745,
+          "transcriptPreview": "Speaker 1 | 00:05 - 00:32\nToday, know Priors were talking with Liam Fetis. Liam is one of the co creators of ChatGPT, which I think almost everybody uses at this point. He was the VP of post training at OpenAI, and before that was at Google Brain, where he worked on a variety of really early AI innovations. Liam will be telling us a bit about Periodic Labs, his company, which is focused on building an AI foundation lab for atoms. In other words, how do we impact the physical world, material scie"
+        }
+      ]
+    },
+    "blogs": {
+      "count": 0,
+      "items": []
+    }
+  },
+  "items": [
+    {
+      "name": "Swyx",
+      "handle": "@swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @dxtipshq \n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "topTweets": [
+        {
+          "text": "btw ~80% of the world’s agents and ai engineering is done in these 3 square miles https://t.co/dBBQYK0uW3 https://t.co/hLfmiJ3dzg",
+          "likes": 774,
+          "retweets": 20,
+          "replies": 44,
+          "url": "https://x.com/swyx/status/2043778767798317349",
+          "createdAt": "2026-04-13T19:50:04.000Z"
+        },
+        {
+          "text": "If you're looking to improve your writing game, Anh is one of the most consistent heavy hitters I know in devtools HN and she literally just open sourced her writing Skills template for you to use below! https://t.co/jIwfSqDmmz https://t.co/mCbhMHFdAx",
+          "likes": 527,
+          "retweets": 25,
+          "replies": 9,
+          "url": "https://x.com/swyx/status/2043786360012845509",
+          "createdAt": "2026-04-13T20:20:14.000Z"
+        },
+        {
+          "text": "TIL @cognition usage has ~DOUBLED globally since these 2 launches. people are finding all sorts of creative usecases when u can compose agents together and make them proactive.\n\nagent recursion is all you need? https://t.co/YGyuc5O1C0 https://t.co/gakNOYQSas",
+          "likes": 78,
+          "retweets": 5,
+          "replies": 8,
+          "url": "https://x.com/swyx/status/2043770029024653798",
+          "createdAt": "2026-04-13T19:15:20.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Kevin Weil",
+      "handle": "@kevinweil",
+      "bio": "VP Science @OpenAI, BoD @Cisco @nature_org, LTC @USArmyReserve\nEx: Pres @Planet, Head of Product @Instagram @Twitter\n❤️ @elizabeth ultramarathons kids cats math",
+      "topTweets": [
+        {
+          "text": "Could not agree more with @gdb. https://t.co/G7ixIxeYV0",
+          "likes": 72,
+          "retweets": 1,
+          "replies": 1,
+          "url": "https://x.com/kevinweil/status/2043934843487302114",
+          "createdAt": "2026-04-14T06:10:15.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "@petergyang",
+      "bio": "I share extremely practical AI tutorials and interviews | Join 140K+ readers at https://t.co/XYKTmGVH14 | Product at Roblox",
+      "topTweets": [
+        {
+          "text": "I know OpenClaw isn't part of OpenAI but this feels like a mini-crisis for OpenAI if the GPT integration doesn't improve soon.\n\nThe bar is GPT needs to be just as good if not better for OpenClaw as Opus. https://t.co/zTVCpzI3EQ",
+          "likes": 279,
+          "retweets": 7,
+          "replies": 130,
+          "url": "https://x.com/petergyang/status/2043732939817791979",
+          "createdAt": "2026-04-13T16:47:58.000Z"
+        },
+        {
+          "text": "The thing I have to remind myself constantly with OpenClaw, Claude Code, and the like is am I actually setting up workflows to get real work done or am I just optimizing my OpenClaw and Claude Code setup.\n\nVery easy to just do the latter because it feels like progress (and is fun",
+          "likes": 199,
+          "retweets": 5,
+          "replies": 65,
+          "url": "https://x.com/petergyang/status/2043848480423325757",
+          "createdAt": "2026-04-14T00:27:05.000Z"
+        },
+        {
+          "text": "lol straight fire🔥 https://t.co/wbWiCGizqR",
+          "likes": 8,
+          "retweets": 0,
+          "replies": 0,
+          "url": "https://x.com/petergyang/status/2043880587623313826",
+          "createdAt": "2026-04-14T02:34:40.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "@thenanyu",
+      "bio": "head of product @linear",
+      "topTweets": [
+        {
+          "text": "Bill Simmons Tommy Gunn energy https://t.co/sC7SrYU2te",
+          "likes": 1,
+          "retweets": 0,
+          "replies": 0,
+          "url": "https://x.com/thenanyu/status/2043885767152320875",
+          "createdAt": "2026-04-14T02:55:15.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Thariq",
+      "handle": "@trq212",
+      "bio": "Claude Code @anthropicai.   prev YC W20, mit media lab. \n\ntowards machines of loving grace",
+      "topTweets": [
+        {
+          "text": "Have you tried the new Claude Code renderer? What has your experience been like?\n\nIf you haven't, you can enable it with: CLAUDE_CODE_NO_FLICKER=1 claude https://t.co/VqXbsfSlTJ",
+          "likes": 1043,
+          "retweets": 44,
+          "replies": 239,
+          "url": "https://x.com/trq212/status/2043814646600348046",
+          "createdAt": "2026-04-13T22:12:38.000Z"
+        },
+        {
+          "text": "Full docs are here: https://t.co/4JfkQb98Ir",
+          "likes": 49,
+          "retweets": 2,
+          "replies": 3,
+          "url": "https://x.com/trq212/status/2043814648315818242",
+          "createdAt": "2026-04-13T22:12:39.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "@amasad",
+      "bio": "ceo @replit. civilizationist",
+      "topTweets": [
+        {
+          "text": "You can now configure your app hosting region. Especially useful for compliance &amp; privacy laws. https://t.co/E1A9sbxIpP",
+          "likes": 202,
+          "retweets": 21,
+          "replies": 23,
+          "url": "https://x.com/amasad/status/2043785145606656223",
+          "createdAt": "2026-04-13T20:15:25.000Z"
+        },
+        {
+          "text": "GPT-2 was actually too dangerous…ly hilarious https://t.co/NqS5Ey4rOk",
+          "likes": 73,
+          "retweets": 0,
+          "replies": 6,
+          "url": "https://x.com/amasad/status/2043897322690752904",
+          "createdAt": "2026-04-14T03:41:10.000Z"
+        },
+        {
+          "text": "Most people are loose with what’s measurable and rigid with what’s inherently fuzzy. They bend data to fit the story, but demand precision from things that don’t survive contact with reality.\n\nLARPing rigor.",
+          "likes": 48,
+          "retweets": 4,
+          "replies": 7,
+          "url": "https://x.com/amasad/status/2043948524908490953",
+          "createdAt": "2026-04-14T07:04:37.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "@rauchg",
+      "bio": "@vercel CEO",
+      "topTweets": [
+        {
+          "text": "Today we're open sourcing https://t.co/p76KVdY7dG, a reference platform for cloud coding agents.\n\nYou've heard that companies like Stripe (Minions), Ramp (Inspect), Spotify (Honk), Block (Goose), and others are building their own \"AI software factories\". Why?\n\n1️⃣ On a technical ",
+          "likes": 2082,
+          "retweets": 154,
+          "replies": 79,
+          "url": "https://x.com/rauchg/status/2043869656931529034",
+          "createdAt": "2026-04-14T01:51:14.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "@levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "topTweets": [
+        {
+          "text": "The more enterprises I talk to about AI agent transformation, the more it’s clear that there is going to be a new type of role in most enterprises going forward. The job is to be the agent deployer and manager in teams. Here’s the rough JD:\n\nThis person will need to figure out wh",
+          "likes": 1265,
+          "retweets": 132,
+          "replies": 105,
+          "url": "https://x.com/levie/status/2043883641366032638",
+          "createdAt": "2026-04-14T02:46:48.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Ryo Lu",
+      "handle": "@ryolu_",
+      "bio": "Design @Cursor_ai. Early @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+      "topTweets": [
+        {
+          "text": "come hang out if you’re in SF! https://t.co/TOvyrATnq3",
+          "likes": 162,
+          "retweets": 4,
+          "replies": 13,
+          "url": "https://x.com/ryolu_/status/2043764673527595095",
+          "createdAt": "2026-04-13T18:54:04.000Z"
+        },
+        {
+          "text": "split it up, down, left, right, your way\n\nmore customizations and multi-agent views are coming https://t.co/ijda4QylQw",
+          "likes": 91,
+          "retweets": 6,
+          "replies": 7,
+          "url": "https://x.com/ryolu_/status/2043891602381500583",
+          "createdAt": "2026-04-14T03:18:26.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "@garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "topTweets": [
+        {
+          "text": "https://t.co/OAfCynPNcW",
+          "likes": 72,
+          "retweets": 1,
+          "replies": 7,
+          "url": "https://x.com/garrytan/status/2043946845781799087",
+          "createdAt": "2026-04-14T06:57:57.000Z"
+        },
+        {
+          "text": "GBrain v0.9.3 now available. Search tuning, search evals, CJK queries, and better health checks! Plus lots of security hotfixes. \n\nAsk your claw or hermes to upgrade. https://t.co/ywYaRruXEZ",
+          "likes": 33,
+          "retweets": 1,
+          "replies": 7,
+          "url": "https://x.com/garrytan/status/2043948627291451625",
+          "createdAt": "2026-04-14T07:05:02.000Z"
+        },
+        {
+          "text": "GBrain is an opinionated setup that is literally *my* OpenClaw/Hermes Agent setup. It's not just opinionated search but also skillpacks including a voice agent built on OpenAI Realtime (about to upgrade to Gemini Live) so your Claw can talk to you. \n\nhttps://t.co/yFpFU4pn5b",
+          "likes": 10,
+          "retweets": 1,
+          "replies": 3,
+          "url": "https://x.com/garrytan/status/2043948971568312473",
+          "createdAt": "2026-04-14T07:06:24.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "@nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "topTweets": [
+        {
+          "text": "https://t.co/t6b127WN0I",
+          "likes": 52,
+          "retweets": 2,
+          "replies": 4,
+          "url": "https://x.com/nikunj/status/2043833945251561584",
+          "createdAt": "2026-04-13T23:29:19.000Z"
+        },
+        {
+          "text": "Frontier labs greatest retention perk must be truly unlimited tokens 😅\n\n> person joins a fast growing “agentic” startup\n> discovers there are token limits\n> discovers they have to use open source models to balance costs\n> decides to say f this and go back to said frontier lab\n\nT",
+          "likes": 50,
+          "retweets": 0,
+          "replies": 4,
+          "url": "https://x.com/nikunj/status/2043808491807396059",
+          "createdAt": "2026-04-13T21:48:11.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "@danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "topTweets": [
+        {
+          "text": "Software engineering in 2026 needs two roles: \n\nA pirate and an architect.\n\nThe pirate codes as fast as possible to figure out what's valuable. The architect turns that sloppy mess into a well-oiled machine.\n\nHere's how it works and why: https://t.co/TDjCnt5Odl",
+          "likes": 327,
+          "retweets": 27,
+          "replies": 19,
+          "url": "https://x.com/danshipper/status/2043819933675450455",
+          "createdAt": "2026-04-13T22:33:39.000Z"
+        },
+        {
+          "text": "“An agent is just folder” is an insanely good mental model \n\nKieran has changed the way I think about AI systems. Worth your time 👇 https://t.co/qLKaQFzfMx",
+          "likes": 247,
+          "retweets": 17,
+          "replies": 8,
+          "url": "https://x.com/danshipper/status/2043739805276619223",
+          "createdAt": "2026-04-13T17:15:15.000Z"
+        },
+        {
+          "text": "new technology requires philosophy\n\nhere’s how language models have changed how I think about the world:\n https://t.co/jTlwstPnEa",
+          "likes": 23,
+          "retweets": 3,
+          "replies": 0,
+          "url": "https://x.com/danshipper/status/2043723146683908414",
+          "createdAt": "2026-04-13T16:09:03.000Z"
+        }
+      ],
+      "category": "推文"
+    },
+    {
+      "name": "No Priors",
+      "title": "AI for Atoms: How Periodic Labs is Revolutionizing Materials Engineering with Co-Founder Liam Fedus",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-04-03T10:00:00.000Z",
+      "transcriptLength": 34745,
+      "transcriptPreview": "Speaker 1 | 00:05 - 00:32\nToday, know Priors were talking with Liam Fetis. Liam is one of the co creators of ChatGPT, which I think almost everybody uses at this point. He was the VP of post training at OpenAI, and before that was at Google Brain, where he worked on a variety of really early AI innovations. Liam will be telling us a bit about Periodic Labs, his company, which is focused on building an AI foundation lab for atoms. In other words, how do we impact the physical world, material scie",
+      "category": "播客"
+    }
+  ]
+}
